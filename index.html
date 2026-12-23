@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script>window.WEB={"u": "https://ugfvwimzvroscibxjvfu.supabase.co", "k": "sb_publishable_c_DcNzzK0855tTOACUe-Zw_vVvHip_p"}</script>
 <script>
 // the visitor counter: runs before anything else on the page, so that even a very short visit is recorded
@@ -17,7 +17,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)left=Date.n
 // back button: the page comes back to life without loading again
 addEventListener('pageshow',e=>{if(e.persisted){id=uid();W.ping().catch(()=>{})}})})();
 </script>
-<title>सत्य के प्रयोग: परिचय और पूरा भाग 1</title>
+<title>My Experiments with Truth: Introduction and Complete Part 1</title>
 <meta name="claude:search" content="Playable Hindi and Hinglish audiobook of the whole of Part I, laid out like a video app's watch page and playlist with a yellow accent. Twenty-seven videos to choose from, with shuffle, repeat, watched marks, hidden chapters, double-tap skip, hold for 2x, captions, speed, quality, sleep timer, screen lock, mini player, transcript and full screen. A scanned 1927 book opens and turns its pages while narration, music, subtitles and a phrase highlight run.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Tiro+Devanagari+Hindi&display=swap">
 <style>
@@ -205,41 +205,42 @@ body.mouse #player:not(.mini):not(.fill){position:relative}
 <symbol id="i-ff" viewBox="0 0 24 24"><path class="s" d="M3 6v12l8-6zM12 6v12l8-6z"/></symbol><symbol id="i-rw" viewBox="0 0 24 24"><path class="s" d="M21 6v12l-8-6zM12 6v12l-8-6z"/></symbol>
 <symbol id="i-gl" viewBox="0 0 24 24"><circle cx="7" cy="13" r="3.700"/><circle cx="17" cy="13" r="3.700"/><path d="M10.700 12.500c.8-.7 1.800-.7 2.600 0"/></symbol>
 </svg>
-<div id="gate" hidden><form novalidate><div class="gi"><svg><use href="#i-gl"/></svg></div><h2>सत्य के प्रयोग</h2><p>देखने के लिए अपना ईमेल डालिए</p><input type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="naam@example.com" aria-label="ईमेल" aria-describedby="ger"><div class="er" id="ger" role="alert"></div><button class="go">देखना शुरू कीजिए</button><p class="nt"><a href="privacy.html" style="color:inherit;display:inline-block;padding:12px">प्राइवेसी</a></p></form></div>
-<header id="mast"><a id="brand" aria-hidden="true"><i><svg><use href="#i-gl"/></svg></i>सत्य के प्रयोग</a><label><input type="search" id="ms" placeholder="सभी वीडियो में खोजिए" aria-label="सभी वीडियो में खोजिए"><svg><use href="#i-find"/></svg></label><span></span></header>
+<div id="gate" hidden><form novalidate><div class="gi"><svg><use href="#i-gl"/></svg></div><h2>My Experiments with Truth</h2><p>Enter your email to watch</p><input type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="name@example.com" aria-label="Email" aria-describedby="ger"><div class="er" id="ger" role="alert"></div><button class="go">Start watching</button><p class="nt"><a href="privacy.html" style="color:inherit;display:inline-block;padding:12px">Privacy</a></p></form></div>
+<header id="mast"><a id="brand" aria-hidden="true"><i><svg><use href="#i-gl"/></svg></i>My Experiments with Truth</a><label><input type="search" id="ms" placeholder="Search all videos" aria-label="Search all videos"><svg><use href="#i-find"/></svg></label><span></span></header>
 <div id="player" class="on busy"><div id="deck"><canvas id="glow" width="32" height="18"></canvas>
-<div id="stage"><div id="vig"></div><div id="doha"><small>कबीर</small><span></span><span></span></div><div id="card"></div><div id="fade"></div><div id="sub"></div><div id="load"></div></div>
+<div id="stage"><div id="vig"></div><div lang="hi" id="doha"><small>कबीर</small><span></span><span></span></div><div lang="hi" id="card"></div><div id="fade"></div><div lang="hi" id="sub"></div><div id="load"></div></div>
 <div id="shade"></div><div id="tap"></div>
 <div class="fx" id="fxl"><svg><use href="#i-rw"/></svg><span></span></div><div class="fx" id="fxr"><svg><use href="#i-ff"/></svg><span></span></div>
-<div class="mid"><button id="prev" aria-label="पिछला वीडियो"><svg><use href="#i-prev"/></svg></button><button id="play" aria-label="चलाइए"><svg><use href="#i-play"/></svg></button><button id="nxt" aria-label="अगला वीडियो"><svg><use href="#i-next"/></svg></button></div>
+<div class="mid"><button id="prev" aria-label="Previous video"><svg><use href="#i-prev"/></svg></button><button id="play" aria-label="Play"><svg><use href="#i-play"/></svg></button><button id="nxt" aria-label="Next video"><svg><use href="#i-next"/></svg></button></div>
 <div id="spin"></div><div id="pop"><svg><use href="#i-play"/></svg></div>
-<div class="top"><button class="ic" id="min" aria-label="छोटा प्लेयर"><svg><use href="#i-down"/></svg></button><div class="sp"><div id="ttl"><b></b><span></span></div></div><button class="ic" id="lst" data-act="list" aria-label="प्लेलिस्ट"><svg><use href="#i-list"/></svg></button><button class="ic" id="auto" role="switch" aria-label="अगला वीडियो अपने आप चलाइए"><i></i></button><button class="ic" id="cc" aria-label="सबटाइटल"><svg><use href="#i-cc"/></svg></button><button class="ic" id="gear" aria-label="सेटिंग"><svg><use href="#i-set"/></svg></button></div>
-<div class="bot"><button id="time" aria-label="समय"></button><button id="chap" aria-label="चैप्टर देखिए"><b></b><svg><use href="#i-right"/></svg></button><div class="sp"></div><div id="vol"><button class="ic" id="mute" aria-label="आवाज़ बंद"><svg><use href="#i-vol"/></svg></button><input id="vr" type="range" min="0" max="1" step=".05" value="1" aria-label="आवाज़"></div><button class="ic dk" id="mbtn" aria-label="छोटा प्लेयर"><svg><use href="#i-mini"/></svg></button><button class="ic dk" id="wide" aria-label="थिएटर मोड"><svg><use href="#i-wide"/></svg></button><button class="ic" id="full" aria-label="पूरी स्क्रीन"><svg><use href="#i-full"/></svg></button></div>
-<div class="acts"><button data-act="list"><svg><use href="#i-list"/></svg>प्लेलिस्ट</button><button data-act="like"><svg><use href="#i-like"/></svg><span class="lk">पसंद</span></button><button data-act="script"><svg><use href="#i-text"/></svg>ट्रांसक्रिप्ट</button><button data-act="speed"><svg><use href="#i-spd"/></svg><span class="rt">1x</span></button><button data-act="sleep"><svg><use href="#i-moon"/></svg>स्लीप टाइमर</button><button data-act="lock"><svg><use href="#i-lock"/></svg>लॉक</button></div>
-<div id="end"><small>आगे</small><b></b><div><button class="pill" id="again">दोबारा</button><button class="pill y" id="ennext">चलाइए</button></div></div>
-<div id="bar" role="slider" tabindex="0" aria-label="समय" aria-valuemin="0"><div id="segs"></div><div id="knob"></div></div>
-<div id="tip"><canvas width="320" height="180"></canvas><b></b><u></u></div><div id="fine">बारीकी के लिए उंगली ऊपर ले जाइए</div>
+<div class="top"><button class="ic" id="min" aria-label="Miniplayer"><svg><use href="#i-down"/></svg></button><div class="sp"><div id="ttl"><b></b><span></span></div></div><button class="ic" id="lst" data-act="list" aria-label="Playlist"><svg><use href="#i-list"/></svg></button><button class="ic" id="auto" role="switch" aria-label="Autoplay next video"><i></i></button><button class="ic" id="cc" aria-label="Subtitles"><svg><use href="#i-cc"/></svg></button><button class="ic" id="gear" aria-label="Settings"><svg><use href="#i-set"/></svg></button></div>
+<div class="bot"><button id="time" aria-label="Time"></button><button id="chap" aria-label="View chapters"><b></b><svg><use href="#i-right"/></svg></button><div class="sp"></div><div id="vol"><button class="ic" id="mute" aria-label="Mute"><svg><use href="#i-vol"/></svg></button><input id="vr" type="range" min="0" max="1" step=".05" value="1" aria-label="Volume"></div><button class="ic dk" id="mbtn" aria-label="Miniplayer"><svg><use href="#i-mini"/></svg></button><button class="ic dk" id="wide" aria-label="Theater mode"><svg><use href="#i-wide"/></svg></button><button class="ic" id="full" aria-label="Full screen"><svg><use href="#i-full"/></svg></button></div>
+<div class="acts"><button data-act="list"><svg><use href="#i-list"/></svg>Playlist</button><button data-act="like"><svg><use href="#i-like"/></svg><span class="lk">Like</span></button><button data-act="script"><svg><use href="#i-text"/></svg>Transcript</button><button data-act="speed"><svg><use href="#i-spd"/></svg><span class="rt">1x</span></button><button data-act="sleep"><svg><use href="#i-moon"/></svg>Sleep timer</button><button data-act="lock"><svg><use href="#i-lock"/></svg>Lock</button></div>
+<div id="end"><small>Up next</small><b></b><div><button class="pill" id="again">Replay</button><button class="pill y" id="ennext">Play</button></div></div>
+<div id="bar" role="slider" tabindex="0" aria-label="Time" aria-valuemin="0"><div id="segs"></div><div id="knob"></div></div>
+<div id="tip"><canvas width="320" height="180"></canvas><b></b><u></u></div><div id="fine">Slide up for finer seeking</div>
 <div id="fast">2x <svg><use href="#i-ff"/></svg></div><div id="toast" role="status"></div>
-<button id="unlock"><svg><use href="#i-lock"/></svg>अनलॉक कीजिए</button>
-<div id="mc"><button id="mo" aria-label="बड़ा कीजिए"></button><button class="ic" id="mp" aria-label="चलाइए या रोकिए"><svg><use href="#i-play"/></svg></button><button class="ic" id="mx" aria-label="बंद कीजिए"><svg><use href="#i-x"/></svg></button></div>
-<div id="dim"></div><section id="panel" aria-label="पैनल"><div id="ph"><button class="ic" id="pb" aria-label="वापस"><svg><use href="#i-back"/></svg></button><b></b><button class="ic" id="px" aria-label="बंद कीजिए"><svg><use href="#i-x"/></svg></button></div><div id="pc"></div></section>
+<button id="unlock"><svg><use href="#i-lock"/></svg>Unlock</button>
+<div id="mc"><button id="mo" aria-label="Expand"></button><button class="ic" id="mp" aria-label="Play or pause"><svg><use href="#i-play"/></svg></button><button class="ic" id="mx" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+<div id="dim"></div><section id="panel" aria-label="Panel"><div id="ph"><button class="ic" id="pb" aria-label="Back"><svg><use href="#i-back"/></svg></button><b></b><button class="ic" id="px" aria-label="Close"><svg><use href="#i-x"/></svg></button></div><div id="pc"></div></section>
 </div></div>
 <main>
-<h1>सत्य के प्रयोग: परिचय और पूरा भाग 1</h1>
+<h1>My Experiments with Truth: Introduction and Complete Part 1</h1>
 <button id="more" data-act="desc"></button>
-<div class="own"><i><svg><use href="#i-gl"/></svg></i><div><b>My Experiments with Truth</b><span>महात्मा गांधी की आत्मकथा, ऑडियोबुक</span></div></div>
-<div class="pills"><button class="pill" data-act="like"><svg><use href="#i-like"/></svg><span class="lk">पसंद</span></button><button class="pill" data-act="script"><svg><use href="#i-text"/></svg>ट्रांसक्रिप्ट</button><button class="pill" data-act="speed"><svg><use href="#i-spd"/></svg><span class="rt">1x</span></button><button class="pill" data-act="sleep"><svg><use href="#i-moon"/></svg>स्लीप टाइमर</button><button class="pill webo" data-act="share"><svg><use href="#i-share"/></svg>शेयर</button><button class="pill" data-act="stats"><svg><use href="#i-bars"/></svg>Analytics</button></div>
-<div class="webo" id="crowd"><p id="live" hidden><i></i><span></span></p><form id="who"><input maxlength="40" placeholder="आपका नाम (मर्ज़ी हो तो)" aria-label="आपका नाम"><button class="pill">भेजिए</button><span></span><button type="button">बदलिए</button></form><p class="nt">नाम सिर्फ़ इस ऑडियोबुक के मालिक को दिखता है। यह साइट व्यू, सुनने का समय, डिवाइस और टाइम ज़ोन गिनती है।</p></div>
+<div class="own"><i><svg><use href="#i-gl"/></svg></i><div><b>My Experiments with Truth</b><span>Mahatma Gandhi’s autobiography, audiobook</span></div></div>
+<div class="pills"><button class="pill" data-act="like"><svg><use href="#i-like"/></svg><span class="lk">Like</span></button><button class="pill" data-act="script"><svg><use href="#i-text"/></svg>Transcript</button><button class="pill" data-act="speed"><svg><use href="#i-spd"/></svg><span class="rt">1x</span></button><button class="pill" data-act="sleep"><svg><use href="#i-moon"/></svg>Sleep timer</button><button class="pill webo" data-act="share"><svg><use href="#i-share"/></svg>Share</button><button class="pill" data-act="stats"><svg><use href="#i-bars"/></svg>Analytics</button></div>
+<div class="webo" id="crowd"><p id="live" hidden><i></i><span></span></p><form id="who"><input maxlength="40" placeholder="Your name (optional)" aria-label="Your name"><button class="pill">Send</button><span></span><button type="button">Change</button></form><p class="nt">Only the owner of this audiobook sees your name. This site records views, listening time, device and time zone.</p></div>
 </main>
-<div id="side"><aside id="pl" aria-label="प्लेलिस्ट"><div id="phead" class="phd"><div><b>सत्य के प्रयोग: भाग 1</b><span id="pinfo"></span><span id="tot"></span><span id="pnext"></span></div><button class="ic shuf" aria-label="शफ़ल"><svg><use href="#i-shuf"/></svg></button><button class="ic rep" aria-label="प्लेलिस्ट दोहराइए"><svg><use href="#i-loop"/></svg></button></div><div id="plist"></div></aside></div>
-<template id="facts"><ul><li>डर, सोने की चोरी और अदालत से लौट आना: इसी किताब के भाग 1 और 2 में गांधी जी ने खुद लिखा है।</li>
-<li>1922 का मुक़दमा और जज के शब्द: <a href="https://mkgandhi.org/biography/arrest.htm">mkgandhi.org</a> और <a href="https://www.theindiaforum.in/article/great-trial-1922">The India Forum</a>। जज की पंक्ति अंग्रेज़ी से अनुवाद है।</li>
-<li>परिचय वाले वीडियो में दक्षिण अफ़्रीका, डरबन, फ़ीनिक्स और चंपारण की घटनाएँ इसी किताब के भाग 2 से 5 में हैं। आइंस्टाइन की पंक्ति गांधी जी के 70वें जन्मदिन (1939) के संदेश से है, और अनुवाद है।</li>
-<li>बीच की टिप्पणियाँ (मीराबेन, महादेव देसाई, अहिंसा दिवस, कस्तूरबा का देहांत) किताब का हिस्सा नहीं हैं। पन्ने पर हाइलाइट सिर्फ़ किताब के शब्दों पर चलता है।</li>
-<li>नरसिंह मेहता, भारतेंदु हरिश्चंद्र, निष्कुलानंद और शामल भट्ट की पंक्तियाँ उनके नाम के साथ हैं, मतलब समेत।</li>
-<li>हर हफ़्ते नवजीवन अख़बार में, नवंबर 1925 से: <a href="https://www.mkgandhi.org/newannou/100-years-of-Gandhi-autobiography.php">mkgandhi.org</a></li>
-<li>दोहा कबीर का है। इसके शब्द अलग-अलग संग्रहों में थोड़े अलग मिलते हैं।</li>
-<li>सभी आवाज़ें AI से बनी हैं। ये किसी असली व्यक्ति की आवाज़ की नकल नहीं हैं।</li></ul></template>
+<div id="side"><aside id="pl" aria-label="Playlist"><div id="phead" class="phd"><div><b>My Experiments with Truth: Part 1</b><span id="pinfo"></span><span id="tot"></span><span id="pnext"></span></div><button class="ic shuf" aria-label="Shuffle"><svg><use href="#i-shuf"/></svg></button><button class="ic rep" aria-label="Loop playlist"><svg><use href="#i-loop"/></svg></button></div><div id="plist"></div></aside></div>
+<template id="facts"><ul><li>His fears, the stolen gold and walking out of the courtroom: Gandhi writes about all of these himself in Parts 1 and 2 of this book.</li>
+<li>The 1922 trial and the judge’s words: <a href="https://mkgandhi.org/biography/arrest.htm">mkgandhi.org</a> and <a href="https://www.theindiaforum.in/article/great-trial-1922">The India Forum</a>. The judge’s line is translated from English.</li>
+<li>The events in South Africa, Durban, Phoenix and Champaran in the intro video are in Parts 2 to 5 of this book. Einstein’s line is from his message for Gandhi’s 70th birthday (1939), and is a translation.</li>
+<li>The remarks in between (Mirabehn, Mahadev Desai, the Day of Non-Violence, Kasturba’s death) are not part of the book. The highlight on the page follows only the book’s own words.</li>
+<li>Lines by Narsinh Mehta, Bharatendu Harishchandra, Nishkulanand and Shamal Bhatt are quoted with their names and meanings.</li>
+<li>Published weekly in the newspaper Navajivan from November 1925: <a href="https://www.mkgandhi.org/newannou/100-years-of-Gandhi-autobiography.php">mkgandhi.org</a></li>
+<li>The doha is by Kabir. Its wording differs slightly between collections.</li>
+<li>All voices are made with AI. They do not imitate any real person’s voice.</li></ul>
+</template>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
@@ -374,8 +375,8 @@ function cards(t){
   const hold=D.cards[i+1]&&D.cards[i+1].a-c.b<2,prev=D.cards[i-1]&&c.a-D.cards[i-1].b<2;e.style.opacity=(prev?1:ss((t-c.a+.3)/.5))*(hold?1:1-ss((t-c.b-.3)/.6));
 }
 // ---------- a playlist: every section of the book is its own video, with its own chapters ----------
-const TITLES=['परिचय: पूरी किताब की झलक','भूमिका (Introduction)','चैप्टर 1: Birth and Parentage','चैप्टर 2: Childhood','चैप्टर 3: Child Marriage','चैप्टर 4: Playing the Husband','चैप्टर 5: At the High School','चैप्टर 6: A Tragedy','चैप्टर 7: A Tragedy (Contd.)','चैप्टर 8: Stealing and Atonement','चैप्टर 9: My Father’s Death and My Double Shame','चैप्टर 10: Glimpses of Religion','चैप्टर 11: Preparation for England','चैप्टर 12: Outcaste','चैप्टर 13: In London at Last','चैप्टर 14: My Choice','चैप्टर 15: Playing the English Gentleman','चैप्टर 16: Changes','चैप्टर 17: Experiments in Dietetics','चैप्टर 18: Shyness My Shield','चैप्टर 19: The Canker of Untruth','चैप्टर 20: Acquaintance with Religions','चैप्टर 21: निर्बल के बल राम','चैप्टर 22: Narayan Hemchandra','चैप्टर 23: The Great Exhibition','चैप्टर 24: ‘Called’—But Then?','चैप्टर 25: My Helplessness'];
-const P=$('player'),LIST='सत्य के प्रयोग: भाग 1',SPEEDS=[.25,.5,.75,1,1.25,1.5,1.75,2],name=k=>TITLES[k]||BOOK.parts[k].name,icon=n=>`<svg><use href="#i-${n}"/></svg>`,ico=(b,n)=>b.querySelector('use').setAttribute('href','#i-'+n);
+const TITLES=['Introduction: A Glimpse of the Whole Book','Author’s Introduction','Chapter 1: Birth and Parentage','Chapter 2: Childhood','Chapter 3: Child Marriage','Chapter 4: Playing the Husband','Chapter 5: At the High School','Chapter 6: A Tragedy','Chapter 7: A Tragedy (Contd.)','Chapter 8: Stealing and Atonement','Chapter 9: My Father’s Death and My Double Shame','Chapter 10: Glimpses of Religion','Chapter 11: Preparation for England','Chapter 12: Outcaste','Chapter 13: In London at Last','Chapter 14: My Choice','Chapter 15: Playing the English Gentleman','Chapter 16: Changes','Chapter 17: Experiments in Dietetics','Chapter 18: Shyness My Shield','Chapter 19: The Canker of Untruth','Chapter 20: Acquaintance with Religions','Chapter 21: Nirbal Ke Bal Rama','Chapter 22: Narayan Hemchandra','Chapter 23: The Great Exhibition','Chapter 24: ‘Called’—But Then?','Chapter 25: My Helplessness'];
+const P=$('player'),LIST='My Experiments with Truth: Part 1',SPEEDS=[.25,.5,.75,1,1.25,1.5,1.75,2],name=k=>TITLES[k]||BOOK.parts[k].name,icon=n=>`<svg><use href="#i-${n}"/></svg>`,ico=(b,n)=>b.querySelector('use').setAttribute('href','#i-'+n);
 const hms=t=>{t=Math.max(0,Math.floor(t));const h=Math.floor(t/3600);return h?h+':'+String(Math.floor(t/60)%60).padStart(2,'0')+':'+String(t%60).padStart(2,'0'):fmt(t)};
 let ORDER=[],goal=null,loading=false,want=false,left=false,lastQ,raf=false,scr=null,sleep=null,panel=null,back=null,unlocked=false,ended=false,fastOn=false;
 let S={rate:1,cc:true,cs:1,auto:true,amb:true,q:0,loop:false,all:false,shuf:false,likes:{},k:0,at:{},done:{},stat:{sec:{},day:{},plays:{}}};try{Object.assign(S,JSON.parse(localStorage.getItem('player')||'{}'))}catch{}
@@ -383,17 +384,17 @@ const N=()=>BOOK.parts.length,cur=()=>goal?goal.k:part,len=()=>BOOK.parts[cur()]
 const save=()=>{if(ready&&!fresh){const k=S.k=cur(),t=gt();if(t>len()-12){S.done[k]=1;S.at[k]=0}else S.at[k]=Math.floor(t)}try{localStorage.setItem('player',JSON.stringify(S))}catch{}};
 const resume=k=>S.at[k]>5?S.at[k]:0;
 // ---------- public view counter, on the website only (window.WEB); a claude.ai page cannot reach it ----------
-const WEB=window.WEB,nf=n=>n<1e3?''+n:n<1e5?(n/1e3).toFixed(1).replace('.0','')+' हज़ार':(n/1e5).toFixed(1).replace('.0','')+' लाख';
+const WEB=window.WEB,nf=n=>n<1e3?''+n:n<1e6?(n/1e3).toFixed(1).replace('.0','')+'K':(n/1e6).toFixed(1).replace('.0','')+'M';
 let PUB=null,beatN=0,SRC='direct',beatId=null,beatK=-1,beatS=0,beatAt=0,seenBits=0n,pubAt=0;const shownK=new Set,seenK=new Set;
 const rpc=(...a)=>WEB.rpc(...a);
 const got=c=>{if(c){PUB=c;pubAt=Date.now();views()}};
 const who=()=>WEB.me;
 function beat(end){if(!beatId)return;const s=beatS;beatS=0;beatAt=Date.now();rpc('beat',{p:{...who(),id:beatId,k:beatK,s,pos:gt(),seen:Number(seenBits),src:SRC}},end).then(got).catch(()=>{if(!end)beatS=Math.min(60,beatS+s)})}
 function watch(d){if(!WEB)return;const k=part;if(beatK!==k){if(beatId&&beatS>1)beat(true);beatK=k;beatId=WEB.uid();beatS=0;seenBits=0n;beatAt=beatN=0}beatS+=d;seenBits|=1n<<BigInt(Math.min(49,Math.floor(gt()/len()*50)));if(!beatN||(beatN===1&&beatS>3)||Date.now()-beatAt>4500){beatN++;beat()}}
-const vw=k=>PUB?nf(PUB.views[k]||0)+' व्यू':'';
-const more=k=>{const v=vw(k);$('more').innerHTML=`${v?v+' · ':'महात्मा गांधी · '}${hms(BOOK.parts[k].total)} · 1927 की किताब <b>...और</b>`};
-function views(){if(!PUB)return;const k=cur();more(k);document.querySelectorAll('.v').forEach(b=>b.querySelector('small').textContent='महात्मा गांधी · '+vw(b.k));document.querySelectorAll('.pvw').forEach(e=>e.textContent=nf(PUB.views[k]||0));document.querySelectorAll('.lk').forEach(e=>e.textContent=PUB.likes[k]?nf(PUB.likes[k]):'पसंद');
-  $('live').hidden=!PUB.now;$('live').lastChild.textContent=PUB.now+(PUB.now>1?' लोग अभी देख रहे हैं':' व्यक्ति अभी देख रहा है');$('tot').textContent='कुल '+nf(Object.values(PUB.views).reduce((a,b)=>a+b,0))+' व्यू'}
+const vw=k=>PUB?nf(PUB.views[k]||0)+(PUB.views[k]===1?' view':' views'):'';
+const more=k=>{const v=vw(k);$('more').innerHTML=`${v?v+' · ':'Mahatma Gandhi · '}${hms(BOOK.parts[k].total)} · 1927 book <b>...more</b>`};
+function views(){if(!PUB)return;const k=cur();more(k);document.querySelectorAll('.v').forEach(b=>b.querySelector('small').textContent='Mahatma Gandhi · '+vw(b.k));document.querySelectorAll('.pvw').forEach(e=>e.textContent=nf(PUB.views[k]||0));document.querySelectorAll('.lk').forEach(e=>e.textContent=PUB.likes[k]?nf(PUB.likes[k]):'Like');
+  $('live').hidden=!PUB.now;$('live').lastChild.textContent=PUB.now+(PUB.now>1?' people watching now':' person watching now');$('tot').textContent='Total '+nf(Object.values(PUB.views).reduce((a,b)=>a+b,0))+' views'}
 const inView=WEB&&new IntersectionObserver(es=>es.forEach(e=>{const k=e.target.k;if(e.isIntersecting&&!seenK.has(k)){seenK.add(k);shownK.add(k)}}),{threshold:.6});
 // ---------- the website opens only after an email ----------
 const EMAIL=/^[a-z0-9._%+'-]+@([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,24}$/i,TYPO={'gmial.com':'gmail.com','gmai.com':'gmail.com','gamil.com':'gmail.com','gmail.co':'gmail.com','gmail.con':'gmail.com','gmail.in':'gmail.com','gnail.com':'gmail.com','yaho.com':'yahoo.com','yahoo.con':'yahoo.com','hotmial.com':'hotmail.com','outlook.con':'outlook.com'};
@@ -402,23 +403,25 @@ const mailDomain=async d=>{try{const c=new AbortController,t=setTimeout(()=>c.ab
 const shut=()=>!$('gate').hidden,wall=v=>{$('gate').hidden=!v;for(const e of document.querySelectorAll('#player,main,#side,#mast'))e.inert=v;document.documentElement.classList.toggle('fs',v)};
 function gate(){if(!WEB){
     // the claude.ai copy cannot record anyone, so everybody but the owner is sent to the website
-    const f=$('gate').querySelector('form');f.querySelector('p').textContent='यह ऑडियोबुक अब अपनी वेबसाइट पर है';for(const e of f.querySelectorAll('input,.er,.nt'))e.remove();const a=el('a','go','वेबसाइट पर देखिए');a.href='https://kushalgoel9.github.io/satya-ke-prayog/';a.target='_blank';a.rel='noopener';f.querySelector('.go').replaceWith(a);wall(true);
+    const f=$('gate').querySelector('form');f.querySelector('p').textContent='This audiobook now has its own website';for(const e of f.querySelectorAll('input,.er,.nt'))e.remove();const a=el('a','go','Watch on the website');a.href='https://kushalgoel9.github.io/satya-ke-prayog/';a.target='_blank';a.rel='noopener';f.querySelector('.go').replaceWith(a);wall(true);
     window.claude?.use?.('user').then(async u=>{if(await u?.isOwner())wall(false)}).catch(()=>{});return}
   if(WEB.known||WEB.me.email&&EMAIL.test(WEB.me.email))return;wall(true);WEB.first.then(c=>{if(c?.known){WEB.known=true;try{localStorage.known=1}catch{}if(shut())wall(false)}});const f=$('gate').querySelector('form'),i=f.querySelector('input'),b=f.querySelector('.go'),er=x=>{$('ger').textContent=x;i.setAttribute('aria-invalid',!!x);if(x)i.focus()};
-  i.oninput=()=>er('');f.onsubmit=async e=>{e.preventDefault();if(b.disabled)return;const m=i.value.trim().toLowerCase(),d=m.split('@')[1];if(!m)return er('ईमेल डालिए');if(!EMAIL.test(m)||/\.\.|^\.|\.@/.test(m))return er('यह ईमेल सही नहीं लगता, जैसे naam@gmail.com');if(TYPO[d])return er('क्या आपका मतलब @'+TYPO[d]+' है?');
+  i.oninput=()=>er('');f.onsubmit=async e=>{e.preventDefault();if(b.disabled)return;const m=i.value.trim().toLowerCase(),d=m.split('@')[1];if(!m)return er('Enter your email');if(!EMAIL.test(m)||/\.\.|^\.|\.@/.test(m))return er('That email doesn’t look right. Example: name@gmail.com');if(TYPO[d])return er('Did you mean @'+TYPO[d]+'?');
     if(!unlocked){unlocked=true;audio.play().catch(()=>{});audio.pause()}
-    b.disabled=true;b.textContent='जाँच रहे हैं...';const ok=await mailDomain(d);b.disabled=false;b.textContent='देखना शुरू कीजिए';if(!ok)return er('@'+d+' नाम का कोई ईमेल पता नहीं मिला');
+    b.disabled=true;b.textContent='Checking...';const ok=await mailDomain(d);b.disabled=false;b.textContent='Start watching';if(!ok)return er('No email service found at @'+d);
     WEB.me.email=m;WEB.known=true;try{localStorage.email=m;localStorage.known=1}catch{}WEB.ping().then(got).catch(()=>{});wall(false);scrollTo(0,0);show(true)}}
 function counter(){if(!WEB)return;document.body.classList.add('web');WEB.first.then(got);if(!PUB)rpc('counts').then(got).catch(()=>{});
   setInterval(()=>{if(document.hidden)return;if(Date.now()-pubAt>4500)rpc('counts').then(got).catch(()=>{});if(shownK.size){rpc('shown',{k:[...shownK]}).catch(()=>{});shownK.clear()}},2500);
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&beatS>.5)beat(true)});
   addEventListener('pagehide',()=>beatS>.5&&beat(true));
   let own;try{own=localStorage.ownerOk}catch{}document.querySelectorAll('[data-act=stats]').forEach(b=>b.hidden=!own);
-  const f=$('who'),i=f.querySelector('input'),say=()=>{f.classList.toggle('done',!!S.name);f.querySelector('span').textContent=S.name?'नमस्ते, '+S.name:''};say();
-  f.onsubmit=e=>{e.preventDefault();const n=i.value.trim().slice(0,40);rpc('react',{p:{...who(),name:n}}).then(c=>{S.name=n;save();say();got(c);toast(n?'शुक्रिया, '+n:'नाम हटा दिया')}).catch(()=>toast('नहीं भेज पाए, इंटरनेट देखिए'))};f.querySelector('button[type=button]').onclick=()=>{i.value=S.name||'';f.classList.remove('done');i.focus()}}
+  const f=$('who'),i=f.querySelector('input'),say=()=>{f.classList.toggle('done',!!S.name);f.querySelector('span').textContent=S.name?'Hello, '+S.name:''};say();
+  f.onsubmit=e=>{e.preventDefault();const n=i.value.trim().slice(0,40);rpc('react',{p:{...who(),name:n}}).then(c=>{S.name=n;save();say();got(c);toast(n?'Thank you, '+n:'Name removed')}).catch(()=>toast('Could not send. Check your internet.'))};f.querySelector('button[type=button]').onclick=()=>{i.value=S.name||'';f.classList.remove('done');i.focus()}}
 // chapters inside one video: recap, the book itself, then the closing cards
-function chaps(k){const p=prep(k);if(p.chaps)return p.chaps;let c=[[0,k>1?'पिछली बार की बात':'शुरुआत']],x='';if(k&&p.changes.length)c.push([p.changes[0][0],'किताब का पाठ']);
-  for(const q of p.phrases)if(q.card&&q.card!==x){x=q.card;const w=x.split(';');c.push([q.a,/^भाग \d/.test(w[0])?w[0]+': '+w[1]:/^(अगला|आगे)/.test(w[0])?'अगले वीडियो में':w[0]])}
+// the narration and its on-screen cards stay in Hinglish; these are the English chapter names made from the cards
+const CARD={next:'Up next','आज क्या सीखा':'What we learned today','आपका सवाल':'A question for you','सपोर्ट और पूरी ऑडियो बुक':'Support and the full audiobook','सत्य के प्रयोग':'My Experiments with Truth','मोहनदास करमचंद गांधी':'Mohandas Karamchand Gandhi','नवजीवन अख़बार':'The Navajivan newspaper','पाँच भाग':'Five parts, one life','भाग 1':'Part 1: From childhood to barrister','भाग 2':'Part 2: South Africa','भाग 3':'Part 3: The Durban mob','भाग 4':'Part 4: The magic of a book','भाग 5':'Part 5: Return to India','यह किताब आपके लिए क्यों?':'Why this book is for you','हम कैसे सुनेंगे':'How we will listen'};
+function chaps(k){const p=prep(k);if(p.chaps)return p.chaps;let c=[[0,k>1?'Previously':'Intro']],x='';if(k&&p.changes.length)c.push([p.changes[0][0],'From the book']);
+  for(const q of p.phrases)if(q.card&&q.card!==x){x=q.card;const w=x.split(';');c.push([q.a,CARD[/^भाग \d/.test(w[0])?w[0]:/^(अगला|आगे)/.test(w[0])?'next':w[0]]||w[0]])}
   c.sort((a,b)=>a[0]-b[0]);c=c.filter((v,i)=>!i||!c[i+1]||c[i+1][0]-v[0]>=10);return p.chaps=c.map(([a,n],i)=>({a,n,b:c[i+1]?c[i+1][0]:p.total}))}
 const chAt=t=>{const c=chaps(cur());let i=c.length-1;while(i&&t<c[i].a)i--;return i};
 function shuffle(){ORDER=[...BOOK.parts.keys()];if(S.shuf){const c=cur();ORDER=ORDER.filter(k=>k!==c);for(let i=ORDER.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ORDER[i],ORDER[j]]=[ORDER[j],ORDER[i]]}ORDER.unshift(c)}}
@@ -438,7 +441,7 @@ async function setPart(k,play,t=0){
   // the first tap has to reach the audio element itself, or phones refuse to start it after the download
   if(play&&!unlocked){unlocked=true;audio.play().catch(()=>{})}
   audio.pause();want=play;loading=true;goal={k,t};state();sync();
-  try{prep(k);await need(k,t)}catch(e){if(me===token){loading=false;goal=null;want=false;state();sync();toast('लोड नहीं हुआ, इंटरनेट देखिए')}return}
+  try{prep(k);await need(k,t)}catch(e){if(me===token){loading=false;goal=null;want=false;state();sync();toast('Could not load. Check your internet.')}return}
   if(me!==token)return;
   part=k;D=prep(k);audio.src=url[k];audio.defaultPlaybackRate=audio.playbackRate=S.rate;loading=false;setPart.scene();free(k);lastQ=undefined;
   render(t);chapterUI();if(want)start();else{audio.load();state()}
@@ -447,8 +450,8 @@ function step(d){if(d<0&&gt()>5)return seek(0);const k=near(d);k<0?d<0&&seek(0):
 let idle;
 function show(v,stay){clearTimeout(idle);P.classList.toggle('on',v);if(v&&!stay)idle=setTimeout(()=>{if(playing()&&!scr&&!panel)P.classList.remove('on')},3000)}
 function busy(){P.classList.toggle('busy',loading||(want&&audio&&!audio.paused&&audio.readyState<3))}
-function state(){const p=playing(),n=ended?'re':p?'pause':'play';ico($('play'),n);ico($('mp'),n);$('play').setAttribute('aria-label',p?'रोकिए':'चलाइए');busy();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
-function setEnded(v){ended=v;P.classList.toggle('ended',v);if(v){const n=near(1);$('end').querySelector('small').textContent=n<0?'':'आगे';$('end').querySelector('b').textContent=n<0?'प्लेलिस्ट पूरी हुई':name(n);$('ennext').style.display=n<0?'none':''}if(audio)state()}
+function state(){const p=playing(),n=ended?'re':p?'pause':'play';ico($('play'),n);ico($('mp'),n);$('play').setAttribute('aria-label',p?'Pause':'Play');busy();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
+function setEnded(v){ended=v;P.classList.toggle('ended',v);if(v){const n=near(1);$('end').querySelector('small').textContent=n<0?'':'Up next';$('end').querySelector('b').textContent=n<0?'Playlist finished':name(n);$('ennext').style.display=n<0?'none':''}if(audio)state()}
 let tt;function toast(x){$('toast').textContent=x;$('toast').classList.add('go');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('go'),1800)}
 // ---------- everything that follows the clock ----------
 // long sentences are shown two short lines at a time
@@ -472,14 +475,14 @@ function titles(k){
   const i=k+1;document.querySelector('h1').textContent=name(k);$('ttl').firstChild.textContent=name(k);$('ttl').lastChild.textContent=`${LIST} · ${i}/${N()}`;
   more(k);
   $('segs').replaceChildren(...chaps(k).map(c=>{const s=el('i','','<b></b>');s.style.flex=(c.b-c.a)+' 1 0';return s}));$('bar').setAttribute('aria-valuemax',Math.floor(BOOK.parts[k].total));lastSec=lastK='';prefs();rows(k)}
-function rows(k=cur()){const n=near(1);$('pinfo').textContent=`${k+1} / ${N()} · कुल ${hms(all())}`;$('pnext').textContent=n<0?'यह आखिरी वीडियो है':'आगे: '+name(n);$('nxt').disabled=n<0;
+function rows(k=cur()){const n=near(1);$('pinfo').textContent=`${k+1} / ${N()} · Total ${hms(all())}`;$('pnext').textContent=n<0?'This is the last video':'Next: '+name(n);$('nxt').disabled=n<0;
   document.querySelectorAll('.v').forEach(b=>{const on=b.k===k,f=S.done[b.k]&&!S.at[b.k]?1:(S.at[b.k]||0)/BOOK.parts[b.k].total;b.classList.toggle('cur',on);b.querySelector('u').style.width=cl(f)*100+'%';b.setAttribute('aria-current',on)});
   for(const[i,v]of[['shuf','shuf'],['rep','all']])document.querySelectorAll('.'+i).forEach(b=>b.setAttribute('aria-pressed',S[v]))}
-function vRow(k){const b=el('button','v',`<i class="n">${k+1}</i><span class="th"><canvas width="320" height="180"></canvas><em>${hms(BOOK.parts[k].total)}</em><u></u></span><span class="tx"><b>${esc(name(k))}</b><small>महात्मा गांधी · ${k?k===1?'भूमिका':'भाग 1':'परिचय वीडियो'}</small></span>`);b.k=k;const c=b.querySelector('canvas');c.k=k;c.t=0;seen.observe(c);b.onclick=()=>{SRC='playlist';open(k)};if(WEB){inView.observe(b);if(PUB)b.querySelector('small').textContent='महात्मा गांधी · '+vw(k)}return b}
+function vRow(k){const b=el('button','v',`<i class="n">${k+1}</i><span class="th"><canvas width="320" height="180"></canvas><em>${hms(BOOK.parts[k].total)}</em><u></u></span><span class="tx"><b>${esc(name(k))}</b><small>Mahatma Gandhi · ${k?k===1?'Introduction':'Part 1':'Intro video'}</small></span>`);b.k=k;const c=b.querySelector('canvas');c.k=k;c.t=0;seen.observe(c);b.onclick=()=>{SRC='playlist';open(k)};if(WEB){inView.observe(b);if(PUB)b.querySelector('small').textContent='Mahatma Gandhi · '+vw(k)}return b}
 function chapterUI(){
   save();rows();const L=$('plist');if(L.scrollHeight>L.clientHeight+4){const c=L.querySelector('.cur');if(c)L.scrollTop=c.offsetTop-L.offsetTop-8}
   if(panel==='script'||panel==='desc')openPanel(panel);
-  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:name(part),artist:'महात्मा गांधी',album:LIST})}catch{}
+  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:name(part),artist:'Mahatma Gandhi',album:LIST})}catch{}
 }
 // ---------- small pictures of the page being read, for the seek bar and lists ----------
 const TH={};let queue=Promise.resolve();
@@ -491,47 +494,47 @@ const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){seen
 // ---------- sheets ----------
 const el=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e},esc=x=>String(x??'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
 function chRow(c){const b=el('button','ch',`<canvas width="300" height="170"></canvas><span><b>${esc(c.n)}</b><i class="ts" style="font-style:normal">${hms(c.a)}</i></span>`);b.c=c;b.firstChild.k=cur();b.firstChild.t=c.a;seen.observe(b.firstChild);b.onclick=()=>{seek(c.a,true);if(innerWidth<1000||P.classList.contains('fill'))close()};return b}
-function lnRow(q,k){const b=el('button','ln',`<span><i class="ts" style="font-style:normal">${hms(q.a)}</i></span><span>${esc(q.hi)}${q.en?`<small>${esc(q.en)}</small>`:''}</span>`);b.q=q;b.onclick=()=>k===cur()?seek(q.a,true):(SRC='search',open(k,true,q.a));return b}
+function lnRow(q,k){const b=el('button','ln',`<span><i class="ts" style="font-style:normal">${hms(q.a)}</i></span><span lang="hi">${esc(q.hi)}${q.en?`<small>${esc(q.en)}</small>`:''}</span>`);b.q=q;b.onclick=()=>k===cur()?seek(q.a,true):(SRC='search',open(k,true,q.a));return b}
 function mark(){const C=$('pc');let c;for(const b of C.querySelectorAll(panel==='script'?'.ln':panel==='list'?'.v':'.ch')){const on=panel==='script'?b.q===lastQ:panel==='list'?b.k===cur():b.c===chaps(cur())[chAt(gt())];b.classList.toggle('cur',on);if(on)c=b}
   if(c&&Date.now()-(C.touched||0)>4000)C.scrollTop=c.offsetTop-C.offsetTop-C.clientHeight*.3}
-const label={0:'ऑटो',1080:'1080p',720:'720p',480:'480p',360:'360p'},sleepText=()=>!sleep?'बंद':sleep==='end'?'वीडियो के अंत में':Math.max(1,Math.ceil((sleep-Date.now())/6e4))+' मिनट बाकी';
+const label={0:'Auto',1080:'1080p',720:'720p',480:'480p',360:'360p'},sleepText=()=>!sleep?'Off':sleep==='end'?'End of video':Math.max(1,Math.ceil((sleep-Date.now())/6e4))+' min left';
 const pick=(items,cur,f)=>items.map(([v,x])=>{const b=el('button','row',`<span class="ck">${icon('ck')}</span>${x}`);b.setAttribute('role','menuitemradio');b.setAttribute('aria-checked',v===cur);b.onclick=()=>{f(v);save();close()};return b});
 const PANELS={
-  settings:['सेटिंग',()=>[['q','क्वालिटी',label[S.q],'quality'],['spd','प्लेबैक स्पीड',S.rate===1?'सामान्य':S.rate+'x','speed'],['cc','सबटाइटल',!S.cc?'बंद':S.cs<1?'छोटे':S.cs>1?'बड़े':'सामान्य','caps'],['moon','स्लीप टाइमर',sleepText(),'sleep'],['loop','वीडियो दोहराइए','loop'],['next','अगला वीडियो अपने आप','auto'],['amb','ऐंबियंट मोड','amb'],['lock','स्क्रीन लॉक']].map(([i,x,v,to])=>{
+  settings:['Settings',()=>[['q','Quality',label[S.q],'quality'],['spd','Playback speed',S.rate===1?'Normal':S.rate+'x','speed'],['cc','Subtitles',!S.cc?'Off':S.cs<1?'Small':S.cs>1?'Large':'Normal','caps'],['moon','Sleep timer',sleepText(),'sleep'],['loop','Loop video','loop'],['next','Autoplay next video','auto'],['amb','Ambient mode','amb'],['lock','Lock screen']].map(([i,x,v,to])=>{
     const sw=['loop','auto','amb'].includes(v)&&!to,b=el('button','row',icon(i)+x+(sw?'<i class="sw"></i>':v?`<em>${v} ›</em>`:''));
     if(sw){b.setAttribute('role','switch');b.setAttribute('aria-checked',S[v]);b.onclick=()=>{S[v]=!S[v];b.setAttribute('aria-checked',S[v]);prefs()}}else b.onclick=()=>to?openPanel(to,'settings'):act.lock();return b}),1],
-  quality:['क्वालिटी',()=>pick([1080,720,480,360,0].map(v=>[v,v?label[v]:'ऑटो (स्क्रीन के हिसाब से)']),S.q,v=>{S.q=v;setPart.size()}),1],
-  caps:['सबटाइटल',()=>pick([['off','बंद'],[.85,'छोटे'],[1,'सामान्य'],[1.25,'बड़े']],S.cc?S.cs:'off',v=>{S.cc=v!=='off';if(S.cc)S.cs=v;prefs()}),1],
-  sleep:['स्लीप टाइमर',()=>pick([[null,'बंद'],[10,'10 मिनट'],[15,'15 मिनट'],[20,'20 मिनट'],[30,'30 मिनट'],[45,'45 मिनट'],[60,'60 मिनट'],['end','वीडियो के अंत में']],sleep==='end'?'end':sleep?-1:null,v=>{sleep=v>0?Date.now()+v*6e4:v;toast(v?'स्लीप टाइमर: '+sleepText():'स्लीप टाइमर बंद')}),1],
-  speed:['प्लेबैक स्पीड',()=>{const d=el('div','spd','<output></output><div><button class="ic" aria-label="धीमा">−</button><input id="sr" type="range" min=".25" max="2" step=".05" aria-label="स्पीड"><button class="ic" aria-label="तेज़">+</button></div><div class="chips"></div>'),[m,p]=d.querySelectorAll('.ic'),r=d.querySelector('input');
+  quality:['Quality',()=>pick([1080,720,480,360,0].map(v=>[v,v?label[v]:'Auto (fits your screen)']),S.q,v=>{S.q=v;setPart.size()}),1],
+  caps:['Subtitles',()=>pick([['off','Off'],[.85,'Small'],[1,'Normal'],[1.25,'Large']],S.cc?S.cs:'off',v=>{S.cc=v!=='off';if(S.cc)S.cs=v;prefs()}),1],
+  sleep:['Sleep timer',()=>pick([[null,'Off'],[10,'10 min'],[15,'15 min'],[20,'20 min'],[30,'30 min'],[45,'45 min'],[60,'60 min'],['end','End of video']],sleep==='end'?'end':sleep?-1:null,v=>{sleep=v>0?Date.now()+v*6e4:v;toast(v?'Sleep timer: '+sleepText():'Sleep timer off')}),1],
+  speed:['Playback speed',()=>{const d=el('div','spd','<output></output><div><button class="ic" aria-label="Slower">−</button><input id="sr" type="range" min=".25" max="2" step=".05" aria-label="Speed"><button class="ic" aria-label="Faster">+</button></div><div class="chips"></div>'),[m,p]=d.querySelectorAll('.ic'),r=d.querySelector('input');
     const set=v=>{setRate(v);d.firstChild.textContent=S.rate.toFixed(2)+'x';r.value=S.rate};m.onclick=()=>set(S.rate-.05);p.onclick=()=>set(S.rate+.05);r.oninput=()=>set(+r.value);
-    for(const v of[1,1.25,1.5,1.75,2]){const b=el('button','pill',v===1?'सामान्य':v+'x');b.onclick=()=>{set(v);close()};d.lastChild.append(b)}set(S.rate);return[d]},1],
-  chapters:['चैप्टर',()=>chaps(cur()).map(chRow)],
-  list:['प्लेलिस्ट',()=>[$('phead').cloneNode(true),...BOOK.parts.map((_,k)=>vRow(k))].map((e,i)=>{if(!i){e.removeAttribute('id');e.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));bindHead(e)}return e})],
-  script:['ट्रांसक्रिप्ट',()=>{const f=el('div','','<input type="search" placeholder="सभी वीडियो में खोजिए" aria-label="ट्रांसक्रिप्ट में खोजिए">'),box=el('div');f.id='find';
-    const fill=v=>{box.textContent='';if(!v){box.append(el('div','sec',esc(name(part))),...D.phrases.map(q=>lnRow(q,part)));return mark()}let n=0;for(const[k,p]of BOOK.parts.entries()){const h=p.phrases.filter(q=>q.hi.toLowerCase().includes(v)||q.en&&q.en.toLowerCase().includes(v));if(!h.length)continue;box.append(el('div','sec',esc(name(k))));for(const q of h){if(++n>80)break;box.append(lnRow(q,k))}if(n>80)break}if(!n)box.append(el('div','sec','कुछ नहीं मिला'))};
+    for(const v of[1,1.25,1.5,1.75,2]){const b=el('button','pill',v===1?'Normal':v+'x');b.onclick=()=>{set(v);close()};d.lastChild.append(b)}set(S.rate);return[d]},1],
+  chapters:['Chapters',()=>chaps(cur()).map(chRow)],
+  list:['Playlist',()=>[$('phead').cloneNode(true),...BOOK.parts.map((_,k)=>vRow(k))].map((e,i)=>{if(!i){e.removeAttribute('id');e.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));bindHead(e)}return e})],
+  script:['Transcript',()=>{const f=el('div','','<input type="search" placeholder="Search all videos" aria-label="Search transcripts">'),box=el('div');f.id='find';
+    const fill=v=>{box.textContent='';if(!v){box.append(el('div','sec',esc(name(part))),...D.phrases.map(q=>lnRow(q,part)));return mark()}let n=0;for(const[k,p]of BOOK.parts.entries()){const h=p.phrases.filter(q=>q.hi.toLowerCase().includes(v)||q.en&&q.en.toLowerCase().includes(v));if(!h.length)continue;box.append(el('div','sec',esc(name(k))));for(const q of h){if(++n>80)break;box.append(lnRow(q,k))}if(n>80)break}if(!n)box.append(el('div','sec','No results'))};
     f.firstChild.oninput=e=>fill(e.target.value.trim().toLowerCase());fill('');return[f,box]}],
-  stats:['आपकी Analytics',stats],
-  desc:['जानकारी',()=>{const d=el('div','desc',`<h2>${esc(name(cur()))}</h2><div class="st">${PUB?'<div><b class="pvw">'+nf(PUB.views[cur()]||0)+'</b><span>व्यू</span></div>':''}<div><b>${hms(len())}</b><span>समय</span></div><div><b>${cur()+1}/${N()}</b><span>प्लेलिस्ट में</span></div><div><b>1927</b><span>पहला संस्करण</span></div></div><p>महात्मा गांधी की आत्मकथा, 1927 की असली किताब के पन्नों के साथ। जो पंक्ति पढ़ी जा रही है, वही पन्ने पर पीली होती है।</p><div class="hd"><h3>चैप्टर</h3><button class="pill">सभी देखिए</button></div><div class="car"></div><h3>ट्रांसक्रिप्ट</h3><button class="pill">${icon('text')}ट्रांसक्रिप्ट दिखाइए</button><h3>इस वीडियो का म्यूजिक</h3><div id="map"></div><h3>तथ्य कहाँ से हैं</h3>`);
+  stats:['Your analytics',stats],
+  desc:['Description',()=>{const d=el('div','desc',`<h2>${esc(name(cur()))}</h2><div class="st">${PUB?'<div><b class="pvw">'+nf(PUB.views[cur()]||0)+'</b><span>Views</span></div>':''}<div><b>${hms(len())}</b><span>Length</span></div><div><b>${cur()+1}/${N()}</b><span>In playlist</span></div><div><b>1927</b><span>First edition</span></div></div><p>Mahatma Gandhi’s autobiography, shown on the pages of the original 1927 book. The line being read is highlighted in yellow. Narration and subtitles are in Hinglish.</p><div class="hd"><h3>Chapters</h3><button class="pill">View all</button></div><div class="car"></div><h3>Transcript</h3><button class="pill">${icon('text')}Show transcript</button><h3>Music in this video</h3><div id="map"></div><h3>Sources</h3>`);
     d.querySelector('.car').append(...chaps(cur()).map(chRow));const[a,b]=d.querySelectorAll('.pill');a.onclick=()=>openPanel('chapters','desc');b.onclick=()=>openPanel('script','desc');music(d.querySelector('#map'));d.append($('facts').content.cloneNode(true));return[d]}]
 };
 function openPanel(n,from){if(P.classList.contains('mini'))mini(false);const[t,f,menu]=PANELS[n],same=panel===n,y=$('pc').scrollTop;panel=n;if(!same)back=from||null;const side=!menu&&innerWidth>=1000&&!P.classList.contains('fill');if(side)$('side').prepend($('panel'));else $('deck').append($('panel'));P.classList.toggle('open',!side);P.classList.toggle('menu',!!menu);P.style.setProperty('--pt',Math.max(0,$('deck').getBoundingClientRect().bottom)+'px');$('ph').children[1].textContent=t;$('pb').style.display=back?'':'none';$('pc').touched=0;$('pc').replaceChildren(...f());$('pc').scrollTop=same?y:0;if(n==='list')rows();if(n==='chapters'||n==='script'||n==='list')mark();if(P.classList.contains('fill'))show(false);else show(true)}
 function close(){panel=back=null;$('deck').append($('panel'));P.classList.remove('open','menu');$('pc').textContent='';show(true)}
-function music(box){const names={'1_kahani':['कहानी','#5c4a20'],'2_bachpan':['बचपन','#1f6b74'],'8_sahas':['साहस','#a33b12'],'7_gambhir':['गंभीर','#3b3f63'],'5_shok':['शोक','#4a3a52'],'3_mamta':['ममता','#96445f'],'4_darr':['डर','#2b2b2b'],'6_udaas':['उदास','#3f5870']};
+function music(box){const names={'1_kahani':['Story','#5c4a20'],'2_bachpan':['Childhood','#1f6b74'],'8_sahas':['Courage','#a33b12'],'7_gambhir':['Serious','#3b3f63'],'5_shok':['Grief','#4a3a52'],'3_mamta':['Tenderness','#96445f'],'4_darr':['Fear','#2b2b2b'],'6_udaas':['Sad','#3f5870']};
   const seg=[];let e=0;for(const m of D.music){if(m.a-e>1.5)seg.push(['',e,m.a]);if(m.b>e)seg.push([m.t,Math.max(m.a,e),m.b]);e=Math.max(e,m.b)}if(D.total-e>1.5)seg.push(['',e,D.total]);
-  seg.forEach(([n,a,b])=>{const x=document.createElement('button'),d=names[n]||['मौन',''];x.style.flex=(b-a)+' 0 64px';x.textContent=d[0];x.title=d[0]+' '+fmt(a);if(d[1])x.style.background=d[1];else x.className='q';x.onclick=()=>seek(a,true);box.append(x)})}
+  seg.forEach(([n,a,b])=>{const x=document.createElement('button'),d=names[n]||['Silence',''];x.style.flex=(b-a)+' 0 64px';x.textContent=d[0];x.title=d[0]+' '+fmt(a);if(d[1])x.style.background=d[1];else x.className='q';x.onclick=()=>seek(a,true);box.append(x)})}
 // ---------- listening stats, kept in this browser only ----------
 const dayKey=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 let tick0=0,run=0,runK=-1;
 function count(){const t=Date.now(),d=tick0?Math.min(70,(t-tick0)/1000):0;if(!playing()||loading){tick0=0;return}tick0=t;if(!d){watch(0);return}
   watch(d);const s=S.stat,k=part,y=dayKey(new Date);s.sec[k]=(s.sec[k]||0)+d;s.day[y]=(s.day[y]||0)+d;if(runK!==k){runK=k;run=0}const b=run;run+=d;if(b<30&&run>=30)s.plays[k]=(s.plays[k]||0)+1;if(panel==='stats')openPanel('stats')}
-const mins=s=>s<60?Math.round(s)+' सेकंड':s<3600?Math.round(s/60)+' मिनट':Math.floor(s/3600)+' घं '+Math.round(s%3600/60)+' मि';
+const mins=s=>s<60?Math.round(s)+' sec':s<3600?Math.round(s/60)+' min':Math.floor(s/3600)+' hr '+Math.round(s%3600/60)+' min';
 function stats(){const s=S.stat,sum=o=>Object.values(o).reduce((a,b)=>a+b,0),days=[...Array(7)].map((_,i)=>{const d=new Date;d.setDate(d.getDate()-6+i);return[d,s.day[dayKey(d)]||0]}),top=Math.max(60,...days.map(d=>d[1])),L=Object.entries(s.sec).sort((a,b)=>b[1]-a[1]),lt=L.length?L[0][1]:1;
-  const e=el('div','desc',`<div class="st"><div><b>${mins(sum(s.sec))}</b><span>कुल सुना</span></div><div><b>${sum(s.plays)}</b><span>प्ले</span></div><div><b>${Object.keys(S.done).length}/${N()}</b><span>पूरे वीडियो</span></div></div><h3>पिछले 7 दिन</h3><div class="wk">${days.map(([d,v],i)=>`<div><small>${v?v<60?'<1':Math.round(v/60):''}</small><i style="height:${v?Math.max(3,v/top*100):0}px"></i><span>${i===6?'आज':['रवि','सोम','मंगल','बुध','गुरु','शुक्र','शनि'][d.getDay()]}</span></div>`).join('')}</div><p class="nt">मिनट में</p><h3>वीडियो के हिसाब से</h3>${L.length?L.map(([k,v])=>`<div class="sr"><b>${esc(name(+k))}</b><span>${mins(v)} · ${s.plays[k]||0} प्ले</span><u><i style="width:${v/lt*100}%"></i></u></div>`).join(''):'<p>अभी कुछ नहीं सुना। कोई वीडियो चलाइए, हिसाब यहाँ दिखेगा।</p>'}<p class="nt">यह सिर्फ़ आपका हिसाब है और इसी डिवाइस पर रहता है। 30 सेकंड सुनने पर एक प्ले गिना जाता है।</p>`);return[e]}
+  const e=el('div','desc',`<div class="st"><div><b>${mins(sum(s.sec))}</b><span>Listened</span></div><div><b>${sum(s.plays)}</b><span>Plays</span></div><div><b>${Object.keys(S.done).length}/${N()}</b><span>Videos finished</span></div></div><h3>Last 7 days</h3><div class="wk">${days.map(([d,v],i)=>`<div><small>${v?v<60?'<1':Math.round(v/60):''}</small><i style="height:${v?Math.max(3,v/top*100):0}px"></i><span>${i===6?'Today':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d.getDay()]}</span></div>`).join('')}</div><p class="nt">In minutes</p><h3>By video</h3>${L.length?L.map(([k,v])=>`<div class="sr"><b>${esc(name(+k))}</b><span>${mins(v)} · ${s.plays[k]||0} ${s.plays[k]===1?'play':'plays'}</span><u><i style="width:${v/lt*100}%"></i></u></div>`).join(''):'<p>Nothing yet. Play a video and your stats will show here.</p>'}<p class="nt">These stats are only yours and stay on this device. A play counts after 30 seconds of listening.</p>`);return[e]}
 // ---------- settings ----------
 function setRate(v){S.rate=Math.round(cl(v,.25,2)*100)/100;audio.defaultPlaybackRate=audio.playbackRate=S.rate;document.querySelectorAll('.rt').forEach(e=>e.textContent=S.rate+'x');save()}
 function prefs(){P.classList.toggle('nocc',!S.cc);P.classList.toggle('amb',S.amb);P.style.setProperty('--cs',S.cs);$('cc').setAttribute('aria-pressed',S.cc);$('auto').setAttribute('aria-checked',S.auto);document.querySelectorAll('[data-act=like]').forEach(b=>b.setAttribute('aria-pressed',!!S.likes[cur()]));save()}
-const act={like(){const k=cur();S.likes[k]=!S.likes[k];prefs();if(WEB)rpc('react',{p:{...who(),k,like:S.likes[k]}}).then(got).catch(()=>{})},share(){const u=location.origin+location.pathname+'?v='+cur(),d={title:name(cur()),url:u};navigator.share?navigator.share(d).catch(()=>{}):navigator.clipboard.writeText(u).then(()=>toast('लिंक कॉपी हो गया'))},list(){openPanel('list')},script(){openPanel('script')},speed(){openPanel('speed')},sleep(){openPanel('sleep')},desc(){openPanel('desc')},stats(){WEB?location.href='studio.html':openPanel('stats')},lock(){if(panel)close();P.classList.add('locked');show(false);toast('स्क्रीन लॉक है')}};
+const act={like(){const k=cur();S.likes[k]=!S.likes[k];prefs();if(WEB)rpc('react',{p:{...who(),k,like:S.likes[k]}}).then(got).catch(()=>{})},share(){const u=location.origin+location.pathname+'?v='+cur(),d={title:name(cur()),url:u};navigator.share?navigator.share(d).catch(()=>{}):navigator.clipboard.writeText(u).then(()=>toast('Link copied'))},list(){openPanel('list')},script(){openPanel('script')},speed(){openPanel('speed')},sleep(){openPanel('sleep')},desc(){openPanel('desc')},stats(){WEB?location.href='studio.html':openPanel('stats')},lock(){if(panel)close();P.classList.add('locked');show(false);toast('Screen is locked')}};
 // mouse or touch: the same buttons, placed as on the website or as in the app
 const MOUSE=matchMedia('(hover:hover) and (pointer:fine) and (min-width:700px)');
 function layout(){const d=MOUSE.matches,B=document.querySelector('.bot'),M=document.querySelector('.mid'),T=document.querySelector('.top');P.classList.toggle('desk',d);document.body.classList.toggle('mouse',d);
@@ -551,7 +554,7 @@ function ui(){
   prefs();setRate(S.rate);
   const on=(id,f)=>$(id).onclick=e=>{f(e);if(!P.classList.contains('locked')&&!panel)show(true)};
   on('play',toggle);on('prev',()=>step(-1));on('nxt',()=>step(1));on('time',()=>{left=!left;sync()});on('chap',()=>panel==='chapters'?close():openPanel('chapters'));on('gear',()=>openPanel('settings'));
-  on('cc',()=>{S.cc=!S.cc;prefs();toast(S.cc?'सबटाइटल चालू':'सबटाइटल बंद')});on('auto',()=>{S.auto=!S.auto;prefs();toast(S.auto?'अगला वीडियो अपने आप चलेगा':'वीडियो के बाद रुकेगा')});
+  on('cc',()=>{S.cc=!S.cc;prefs();toast(S.cc?'Subtitles on':'Subtitles off')});on('auto',()=>{S.auto=!S.auto;prefs();toast(S.auto?'Autoplay is on':'Autoplay is off')});
   on('again',()=>seek(0,true));on('ennext',()=>{SRC='next';open(near(1))});
   on('min',()=>P.classList.contains('fill')?full.leave():mini(true));$('mo').onclick=()=>mini(false);$('mp').onclick=toggle;$('mx').onclick=()=>{if(playing())toggle();mini(false)};
   $('unlock').onclick=()=>{P.classList.remove('locked');show(true)};$('px').onclick=close;$('pb').onclick=()=>back?openPanel(back):close();$('dim').onclick=close;
@@ -565,7 +568,7 @@ function ui(){
   audio.onended=()=>{if(loading)return;if(sleep==='end'){sleep=null;setEnded(true);return show(false)}S.done[part]=1;S.at[part]=0;if(S.loop)return seek(0,true);const n=near(1);if(S.auto&&n>=0){SRC='autoplay';fresh=false;return setPart(n,true,resume(n))}rows();setEnded(true);show(false)};
   // housekeeping that must go on with the screen off: next chapter ready in time, sleep timer, last position
   setInterval(()=>{count();if(!playing()||loading)return;save();rows();const n=near(1);if(n>=0&&!url[n]&&D.total-audio.currentTime<150*S.rate){prep(n);need(n).catch(()=>{})}
-    if(sleep>1&&Date.now()>sleep){sleep=null;audio.pause();toast('स्लीप टाइमर: रोक दिया')}
+    if(sleep>1&&Date.now()>sleep){sleep=null;audio.pause();toast('Sleep timer: paused')}
     if('mediaSession'in navigator)try{navigator.mediaSession.setPositionState({duration:len(),position:cl(gt(),0,len()),playbackRate:S.rate})}catch{}},2000);
   addEventListener('pagehide',save);
   if('mediaSession'in navigator)for(const[n,f]of Object.entries({play:()=>audio.paused&&toggle(),pause:()=>playing()&&toggle(),previoustrack:()=>step(-1),nexttrack:()=>step(1),seekbackward:e=>seek(gt()-(e.seekOffset||10)),seekforward:e=>seek(gt()+(e.seekOffset||10)),seekto:e=>seek(e.seekTime)}))try{navigator.mediaSession.setActionHandler(n,f)}catch{}
@@ -574,12 +577,12 @@ function ui(){
 }
 const vol=()=>{ico($('mute'),audio.muted?'mute':'vol');$('vr').value=audio.muted?0:audio.volume};
 let full;
-function bindHead(h){h.querySelector('.shuf').onclick=()=>{S.shuf=!S.shuf;shuffle();save();rows();toast(S.shuf?'शफ़ल चालू':'शफ़ल बंद')};h.querySelector('.rep').onclick=()=>{S.all=!S.all;save();rows();toast(S.all?'प्लेलिस्ट दोहराई जाएगी':'प्लेलिस्ट दोहराना बंद')}}
+function bindHead(h){h.querySelector('.shuf').onclick=()=>{S.shuf=!S.shuf;shuffle();save();rows();toast(S.shuf?'Shuffle on':'Shuffle off')};h.querySelector('.rep').onclick=()=>{S.all=!S.all;save();rows();toast(S.all?'Playlist loop is on':'Playlist loop is off')}}
 const turned=()=>P.classList.contains('fill')&&matchMedia('(orientation:portrait) and (max-width:600px) and (pointer:coarse)').matches;
 // a finger's place inside the player, also when the player is turned sideways
 const loc=e=>{if(turned())return{x:e.clientY,y:innerWidth-e.clientX,w:$('deck').offsetWidth,h:$('deck').offsetHeight};const r=$('deck').getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top,w:r.width,h:r.height}};
 let skipN=0,skipT;
-function skip(d){if(Math.sign(skipN)!==Math.sign(d))skipN=0;skipN+=d;const f=$(d<0?'fxl':'fxr');$(d<0?'fxr':'fxl').classList.remove('go');f.lastChild.textContent=Math.abs(skipN)+' सेकंड';f.classList.add('go');clearTimeout(skipT);skipT=setTimeout(()=>{f.classList.remove('go');skipN=0},650);seek(gt()+d)}
+function skip(d){if(Math.sign(skipN)!==Math.sign(d))skipN=0;skipN+=d;const f=$(d<0?'fxl':'fxr');$(d<0?'fxr':'fxl').classList.remove('go');f.lastChild.textContent=Math.abs(skipN)+' sec';f.classList.add('go');clearTimeout(skipT);skipT=setTimeout(()=>{f.classList.remove('go');skipN=0},650);seek(gt()+d)}
 function fast(v){if(v===fastOn)return;fastOn=v;audio.playbackRate=v?2:S.rate;$('fast').classList.toggle('go',v);if(v)show(false)}
 function gestures(){
   const Z=$('tap'),pts=new Map;let g=null,last=null,one,two=0;
@@ -592,7 +595,7 @@ function gestures(){
     pts.delete(e.pointerId);if(pts.size)return;clearTimeout(g.hold);const G=g;g=null;if(G.held)return fast(false);if(e.type==='pointercancel')return;
     const F=P.classList.contains('fill');
     if(P.classList.contains('locked'))return show(!P.classList.contains('on'));
-    if(G.n===2){if(F&&(G.pinch>1.15||G.pinch<.87)){const z=G.pinch>1;P.classList.toggle('zoom',z);return toast(z?'पूरी स्क्रीन पर फैलाया':'असली आकार')}if(Date.now()-two<600){two=0;step(p.b.x<p.b.w/2?-1:1)}else two=Date.now();return}
+    if(G.n===2){if(F&&(G.pinch>1.15||G.pinch<.87)){const z=G.pinch>1;P.classList.toggle('zoom',z);return toast(z?'Zoomed to fill':'Original size')}if(Date.now()-two<600){two=0;step(p.b.x<p.b.w/2?-1:1)}else two=Date.now();return}
     const dx=p.b.x-p.a.x,dy=p.b.y-p.a.y;
     if(G.moved){if(Math.abs(dy)>50&&Math.abs(dy)>Math.abs(dx)*1.3){if(dy<0&&!F)full.enter();else if(dy>0)F?full.leave():mini(true)}return}
     if(e.pointerType==='mouse'){toggle();return}
@@ -609,7 +612,7 @@ function scrubber(){
   B.addEventListener('pointerdown',e=>{if(e.button)return;e.preventDefault();try{B.setPointerCapture(e.pointerId)}catch{}const p=loc(e);d={x:p.x,y:p.y};scr={g:gOf(p.x-B.offsetLeft)};tip.classList.remove('h');P.classList.add('scrub');show(true,true);preview(scr.g);sync()});
   B.addEventListener('pointermove',e=>{const p=loc(e);if(!d){if(e.pointerType==='mouse'){show(true);tip.classList.add('h');preview(gOf(p.x-B.offsetLeft))}return}
     // the higher the finger, the slower the seek
-    const up=d.y-p.y,f=up>110?.08:up>50?.25:1;$('fine').textContent=f<1?(f<.2?'बहुत बारीक सीक':'बारीक सीक'):'बारीकी के लिए उंगली ऊपर ले जाइए';
+    const up=d.y-p.y,f=up>110?.08:up>50?.25:1;$('fine').textContent=f<1?(f<.2?'Very fine seeking':'Fine seeking'):'Slide up for finer seeking';
     if(f===1&&!d.fine)scr.g=gOf(p.x-B.offsetLeft);else{d.fine=true;scr.g=cl(scr.g+(p.x-d.x)*f*len()/B.offsetWidth,0,len()-1)}d.x=p.x;
     preview(scr.g);sync()});
   const end=e=>{if(!d)return;const g=scr.g;d=null;scr=null;clearTimeout(th);P.classList.remove('scrub');if(e.type==='pointerup')seek(g);else sync();show(true)};
@@ -624,7 +627,7 @@ function keys(){document.addEventListener('keydown',e=>{if(shut())return;
   if(f){e.preventDefault();f();if(!panel&&!P.classList.contains('mini'))show(true)}})}
 function fullscreen(){
   const at=()=>document.fullscreenElement||document.webkitFullscreenElement;let y=0;const on=()=>P.classList.contains('fill');
-  const fill=v=>{if(v===on())return;if(panel)close();if(v){P.classList.remove('mini');y=scrollY}P.classList.toggle('fill',v);P.classList.remove('zoom');document.documentElement.classList.toggle('fs',v);ico($('full'),v?'small':'full');$('full').setAttribute('aria-label',v?'छोटा करें':'पूरी स्क्रीन');if(!v)scrollTo(0,y);show(true);sync()};
+  const fill=v=>{if(v===on())return;if(panel)close();if(v){P.classList.remove('mini');y=scrollY}P.classList.toggle('fill',v);P.classList.remove('zoom');document.documentElement.classList.toggle('fs',v);ico($('full'),v?'small':'full');$('full').setAttribute('aria-label',v?'Exit full screen':'Full screen');if(!v)scrollTo(0,y);show(true);sync()};
   const leave=()=>{fill(false);if(at())try{(document.exitFullscreen||document.webkitExitFullscreen).call(document)?.catch?.(()=>{})}catch{}};
   const enter=async()=>{fill(true);try{await(P.requestFullscreen||P.webkitRequestFullscreen)?.call(P);if(!on())return leave();if(at())await screen.orientation?.lock?.('landscape')}catch{}};
   $('full').onclick=()=>on()?leave():enter();
@@ -632,6 +635,6 @@ function fullscreen(){
   return{enter,leave,toggle:()=>on()?leave():enter()};
 }
 window.frame=t=>render(t);
-boot().catch(e=>{P.classList.remove('busy');$('load').textContent='';toast('लोड नहीं हुआ: '+e.message);$('toast').style.opacity=1});
+boot().catch(e=>{P.classList.remove('busy');$('load').textContent='';toast('Could not load: '+e.message);$('toast').style.opacity=1});
 }
 </script></body></html>
