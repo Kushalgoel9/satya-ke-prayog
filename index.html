@@ -277,7 +277,7 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=x=>{x=cl(x);return x*x*(3-2*x
 let BOOK,D,part=0,audio,render,ready=false,token=0;
 const T={},url={},wait={},BASE=[1,2,3,8,9,11,13,19,20,21];
 async function file(u){const r=await fetch(u);if(!r.ok)throw Error(u);return r.blob()}
-async function tex(i){return T[i]||(wait[i]??=(async()=>{const u=URL.createObjectURL(await file(`img/p${i}.webp`)),im=new Image;im.src=u;await im.decode();const t=new THREE.Texture(im);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;t.needsUpdate=true;t.u=u;return T[i]=t})().finally(()=>delete wait[i]))}
+async function tex(i){return T[i]||(wait[i]??=(async()=>{const u=URL.createObjectURL(await file(`img/p${i}.${i>96?"webp":"jpg"}`)),im=new Image;im.src=u;await im.decode();const t=new THREE.Texture(im);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;t.needsUpdate=true;t.u=u;return T[i]=t})().finally(()=>delete wait[i]))}
 const pagesOf=k=>BOOK.parts[k]&&!BOOK.parts[k].slides?[...new Set([...BASE,...BOOK.parts[k].changes.map(c=>c[1])])]:[];
 // on the website the audio streams and the later pages arrive while the first ones are read; a claude.ai page may only play what it has downloaded
 async function need(k,t=0){const p=prep(k);if(p.slides){const im=new Image;im.src=p.slides[slideAt(p,t)][1];await im.decode().catch(()=>{});if(window.WEB){url[k]=p.audio;return}}if(window.WEB){url[k]=BOOK.parts[k].audio;const C=prep(k).changes;let n=0;while(n+1<C.length&&t>=C[n+1][0])n++;await Promise.all([...new Set([...BASE,...C.slice(Math.max(0,n-1),n+2).map(c=>c[1])])].map(tex));
@@ -550,7 +550,7 @@ function chapterUI(){
 // ---------- small pictures of the page being read, for the seek bar and lists ----------
 const TH={};let queue=Promise.resolve();
 const spot=(k,t)=>{const p=prep(k);if(!k&&t<p.changes[0][0])return[1,240];if(!p.changes.length)return[1,240];let n=0;while(n+1<p.changes.length&&t>=p.changes[n+1][0])n++;const Y=p.track[n];let y=Y[0][1];for(const v of Y)if(v[0]<=t)y=v[1];return[p.changes[n][1],t<=p.changes[0][0]?Y[0][1]-640:y-420]};
-async function small(i){if(!TH[i]){let im=T[i]?.image;if(!im){im=new Image;im.src=`img/p${i}.webp`;await im.decode()}const c=document.createElement('canvas');c.width=480;c.height=797;c.getContext('2d').drawImage(im,0,0,480,797);TH[i]=c}return TH[i]}
+async function small(i){if(!TH[i]){let im=T[i]?.image;if(!im){im=new Image;im.src=`img/p${i}.${i>96?"webp":"jpg"}`;await im.decode()}const c=document.createElement('canvas');c.width=480;c.height=797;c.getContext('2d').drawImage(im,0,0,480,797);TH[i]=c}return TH[i]}
 function paint(cv,c,y){const h=480*cv.height/cv.width;cv.getContext('2d').drawImage(c,0,cl(y*480/1861,0,797-h),480,h,0,0,cv.width,cv.height)}
 const pic={},shot=(cv,f)=>{(pic[f]??=new Promise((y,n)=>{const i=new Image;i.onload=()=>y(i);i.onerror=n;i.src=f})).then(i=>cv.getContext('2d').drawImage(i,0,0,cv.width,cv.height)).catch(()=>{delete pic[f]})};
 function thumb(cv,k,t){const p=BOOK.parts[k];if(p.slides){cv.id_='';return shot(cv,t?p.slides[slideAt(p,t)][1]:p.thumb)}const[i,y]=spot(k,t),id=cv.id_=i+'|'+y;if(TH[i])return paint(cv,TH[i],y);queue=queue.then(async()=>{if(cv.id_===id)paint(cv,await small(i),y)}).catch(()=>{})}
