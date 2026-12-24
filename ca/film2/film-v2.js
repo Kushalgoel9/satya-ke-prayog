@@ -262,7 +262,7 @@ shot(A(7)-.2,'bills',{K:[[0,-1.95,2.6,1.7,-1.95,0,.05,34],[1,-1.95,2.1,1.3,-1.95
 shot(A(11)-.2,'bills',{K:[[0,0,2.6,1.7,0,0,.05,34],[1,0,2.1,1.3,0,0,.1,34]],pool:1.5,stamps:{gold:0,fees:c(14,'utne')}});
 shot(A(15)-.2,'bills',{K:[[0,1.95,2.6,1.7,1.95,0,.05,34],[1,1.95,2.1,1.3,1.95,0,.1,34]],pool:1.5,stamps:{gold:0,fees:0,sab:c(16,'bhaada')}});
 shot(A(17)-.2,'bills',{K:[[0,.6,2.9,2.5,.2,0,0,38],[1,-.2,4.2,2.6,0,0,-.05,38]],stamps:{gold:0,fees:0,sab:0},after:t=>{}});
-shot(A(18)-.25,'map',{K:[[0,19.2,3.4,6.6,19.3,0,4.0,34],[.35,13,5.6,8.6,12,0,3.0,34],[1,.4,2.5,3.2,0,0,0,34]],hi:{india:t=>1-st(c(18,'hazaaron')-.4,c(18,'hazaaron')+.6,t)},land:t=>[1-st(c(18,'nahi hai'),c(18,'nahi hai')+1.2,t),1],route:t=>[1-st(c(18,'hazaaron')-.6,c(18,'ek strait')+.2,t)*.62,1],pin:['HORMUZ',UPW(c(18,'ek strait')),.9],sea:{hz:UPW(c(18,'ek strait'))},labels:[['INDORE','INDORE',t=>win(A(18),A(18)+.4,c(18,'hazaaron'),c(18,'hazaaron')+.6,t),'#ffc53d',58]]});
+shot(A(18)-.25,'map',{K:[[0,16.4,9.2,13.4,16.2,0,3.0,34],[.35,12,7,10,11.4,0,2.6,34],[1,.4,2.5,3.2,0,0,0,34]],hi:{india:t=>1-st(c(18,'hazaaron')-.4,c(18,'hazaaron')+.6,t)},land:t=>[1-st(c(18,'nahi hai'),c(18,'nahi hai')+1.2,t),1],route:t=>[1-st(c(18,'hazaaron')-.6,c(18,'ek strait')+.2,t)*.62,1],pin:['HORMUZ',UPW(c(18,'ek strait')),.9],sea:{hz:UPW(c(18,'ek strait'))},labels:[['INDORE','INDORE',t=>win(A(18),A(18)+.4,c(18,'hazaaron'),c(18,'hazaaron')+.6,t),'#ffc53d',58]]});
 shot(A(19)-.1,'map',{K:[[0,.3,2.1,2.7,0,0,0,34],[.25,.4,3.0,3.4,.1,0,.1,36],[1,-.2,3.6,3.7,0,0,.35,37]],flow:.004,sea:{pg:t=>on(t,c(20,'do bade sea'),c(20,'Jaise do')+2),go:t=>on(t,c(20,'sea areas'),c(20,'Jaise do')+2),hz:t=>Math.max(on(t,c(20,'patla'),c(20,'do bade sea')),on(t,c(20,'patli si'),c(20,'Insaan')))},labels:[['PERSIAN GULF','PERSIAN GULF',Y(c(20,'do bade sea'),c(20,'Insaan')),'#a8f0f2'],['GULF OF OMAN','GULF OF OMAN',Y(c(20,'sea areas'),c(20,'Insaan')),'#a8f0f2'],['STRAIT','HORMUZ',t=>Math.max(on(t,c(19,'strait'),c(20,'jo do')),on(t,c(20,'patli si'),c(20,'Insaan')-.3)),'#fff',-90]]});
 shot(c(20,'Insaan khod')-.1,'world',{K:[[0,42,28,13],[1,35,29,8.5]],pins:{suez:UPW(c(20,'canal, jaise',-.2))},names:{suez:UPW(c(20,'Suez'))}});
 shot(c(20,'Nature banaye')-.1,'map',{K:NR.near,flow:.004,sea:{hz:UPW(c(20,'strait. aur')-1)},pin:['HORMUZ',UPW(c(20,'Strait of Hormuz')),.7],labels:[['STRAIT OF HORMUZ','HORMUZ',UPW(c(20,'Strait of Hormuz')),'#ffd99a',-150]]});
@@ -377,14 +377,14 @@ const extra=(t,s)=>{if(s.date==1){const a=A(24);mid('dt',win(a,a+.6,s.b-.35,s.b,
 let dead=0,last=-1;const FILES={swap2:['swap'],p19:['p19a','p19b','p19c'],p22:['p22a','p22b','p22c'],m26:['m1','m2','m3','m4']};
 // page pictures leave the graphics memory when their shot is far away; three uploads them again when needed
 const free=i=>{const keep=new Set();for(let k=i-1;k<i+4;k++)if(SH[k])(FILES[SH[k].set]||[SH[k].set]).forEach(f=>keep.add('d/'+f+'.webp'));for(const[u,p]of texC)if(u.startsWith('d/')&&!keep.has(u))p.then(t=>t.dispose())};
-const VG=vig.style.background;const sg=snap.getContext('2d');let CK=0,pt0=-9,wall=0,moved=0,fadeAt=-1e9;
+const VG=vig.style.background;const sg=snap.getContext('2d');let CK=0,pt0=-9,wall=0,moved=0,fadeAt=-1e9,PT=-9;
 // the player's clock moves in small jumps on phones; this glides through them so nothing shakes
 const smooth=t=>{if(mount.test)return t;const n=performance.now(),dt=Math.min(.1,(n-wall)/1000);wall=n;if(t!=pt0){moved=n;pt0=t}if(Math.abs(t-CK)>.35)CK=t;else if(n-moved<280)CK=Math.max(CK,CK+dt*(1+cl((t-CK)*2.5,-.6,.6)));return CK};
 const at=t=>{let i=SH.length-1;while(i>0&&SH[i].a>t)i--;return i};
-const render=t0=>{if(dead)return;const t=cl(smooth(t0),0,SH[SH.length-1].b-.001);NOW=t;const i=at(t),s=SH[i],d=load(s.set);
- if(i!=last){const o=SH[last];if(!mount.test&&o&&i==last+1&&d.ok&&DRAW[o.set]?.ok){DRAW[o.set].ok(o.b-.001,o);uiEnd();const q=R.domElement;if(snap.width!=q.width>>1){snap.width=q.width>>1;snap.height=q.height>>1}sg.drawImage(q,0,0,snap.width,snap.height);fadeAt=t}else fadeAt=-1e9;last=i;free(i)}
+const render=t0=>{if(dead)return;const t=cl(smooth(t0),0,SH[SH.length-1].b-.001);NOW=t;const near1=t>=PT&&t-PT<.5;PT=t;if(!near1)fadeAt=-1e9;const i=at(t),s=SH[i],d=load(s.set);
+ if(i!=last){const o=SH[last];if(!mount.test&&near1&&o&&i==last+1&&d.ok&&DRAW[o.set]?.ok){DRAW[o.set].ok(o.b-.001,o);uiEnd();const q=R.domElement;if(snap.width!=q.width>>1){snap.width=q.width>>1;snap.height=q.height>>1}sg.drawImage(q,0,0,snap.width,snap.height);fadeAt=t}else fadeAt=-1e9;last=i;free(i)}
  for(let k=1;k<4;k++)if(SH[i+k]&&(k<2||d.ok))load(SH[i+k].set);
- if(d.ok){d.ok(t,s);extra(t,s)}uiEnd();const f=t>=fadeAt?1-st(0,.38,t-fadeAt):0;snap.style.opacity=f;if(vig._d!==!!s.doc){vig._d=!!s.doc;vig.style.background=s.doc?'linear-gradient(transparent 74%,#04070bd9 100%)':VG}
+ if(d.ok){d.ok(t,s);extra(t,s)}uiEnd();const f=t>=fadeAt?1-st(0,.38,t-fadeAt):0;snap.style.opacity=f;ov.style.opacity=1-f;if(vig._d!==!!s.doc){vig._d=!!s.doc;vig.style.background=s.doc?'linear-gradient(transparent 74%,#04070bd9 100%)':VG}
  blk.style.opacity=Math.max(d.ok?0:1,1-st(0,1.2,t),i==SH.length-1?st(s.b-1.6,s.b-.2,t):0)};
 const resize=(w,h)=>{w=w||root.clientWidth||W;h=h||root.clientHeight||H;ASP=w/h;const px=Math.min(2,globalThis.devicePixelRatio||1),cap=Math.min(1,Math.sqrt(3.7e6/(w*h*px*px)));R.setPixelRatio(mount.test?1:px*cap);R.setSize(w,h,false);const k=Math.min(w/W,h/H);ov.style.transform=`translate(${(w-W*k)/2}px,${(h-H*k)/2}px) scale(${k})`};
 resize();const destroy=()=>{dead=1;R.dispose();R.forceContextLoss?.();root.remove()};
