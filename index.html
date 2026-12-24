@@ -203,7 +203,8 @@ body:not([data-view=watch]) #player.mini{bottom:calc(68px + env(safe-area-inset-
 @media (min-width:1000px){body.mouse:not([data-view=watch]) #nav{top:56px;right:auto;bottom:0;width:232px;height:auto;flex-direction:column;padding:12px;border:0;gap:2px}.mouse #nav h2{display:block;font-size:16px;margin:14px 12px 6px}.mouse #nav button{flex:none;flex-direction:row;justify-content:flex-start;gap:16px;height:44px;padding:0 12px;border-radius:10px;font-size:14px;color:var(--ink)}.mouse #nav button:hover,.mouse #nav [aria-current=page]{background:var(--chip)}.mouse #nav .av{box-shadow:none!important}body.mouse:not([data-view=watch]) #home{margin-left:232px;padding-bottom:60px}body.mouse:not([data-view=watch]) #player.mini{bottom:16px}}
 @media (hover:hover){.vc:hover .th{filter:brightness(1.08)}.tile:hover{filter:brightness(1.12)}}
 #player.mini{padding:0!important}#player.mini #glow{display:none!important}
-#slides{position:absolute;inset:0;display:none;background:#0d3b40}#slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .35s}#slides img.go{opacity:1}.slides #slides{display:block}.slides :is(#vig,#stage>canvas){display:none}#sub b{color:#ffd34d;font-weight:700}#sub b.o{color:#8fd0f5}
+#awake{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#slides{position:absolute;inset:0;display:none;background:#0d3b40}#slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .35s}#slides img.go{opacity:1}.slides #slides{display:block}#slides .film{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .4s;pointer-events:none}#slides .film.on{opacity:1}.slides :is(#vig,#stage>canvas){display:none}#sub b{color:#ffd34d;font-weight:700}#sub b.o{color:#8fd0f5}
 </style></head><body>
 <svg hidden style="display:none"><symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.500 12 4.500l8 7V20h-5.500v-5.500h-5V20H4z"/></symbol><symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 12.500h7M7 16h4"/></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path class="s" d="M7 4.6v14.800a.8.8 0 0 0 1.200.7l12-7.400a.8.8 0 0 0 0-1.400l-12-7.400a.8.8 0 0 0-1.200.7z"/></symbol>
@@ -468,7 +469,7 @@ const now=()=>{const t=goal&&!loading?goal.t:audio?audio.currentTime:0;return fr
 const playing=()=>loading?want:!!audio&&!audio.paused;
 function seek(t,play=playing()){const k=cur();t=cl(t,0,len()-.5);setEnded(false);if(loading)return setPart(k,play,t);fresh=false;goal={k,t};if(audio.readyState)audio.currentTime=t;if(t<.05)goal=null;render(t);if(play&&audio.paused)start()}
 function open(k,play=true,t=resume(k)){save();go('watch',{k});if(!begun){begun=true;fresh=!play;return setPart(k,play,t)}setEnded(false);if(k===cur())return t===resume(k)?play&&!playing()&&toggle():seek(t,play);fresh=!play;setPart(k,play,t)}
-function start(){want=true;fresh=false;setEnded(false);audio.playbackRate=fastOn?2:S.rate;audio.play().then(()=>unlocked=true).catch(()=>{want=false;show(true);state()})}
+function start(){want=true;awake(true);fresh=false;setEnded(false);audio.playbackRate=fastOn?2:S.rate;audio.play().then(()=>unlocked=true).catch(()=>{want=false;show(true);state()})}
 function toggle(){if(P.classList.contains('desk')&&!P.classList.contains('mini')&&!ended){ico($('pop'),playing()?'pause':'play');$('pop').classList.remove('go');void $('pop').offsetWidth;$('pop').classList.add('go')}if(ended)return seek(0,true);if(loading){want=!want;if(want&&!unlocked){unlocked=true;audio.play().catch(()=>{});audio.pause()}return state()}audio.paused?start():audio.pause()}
 async function setPart(k,play,t=0){
   const me=++token;
@@ -485,13 +486,30 @@ function step(d){if(d<0&&gt()>5)return seek(0);const k=near(d);k<0?d<0&&seek(0):
 let idle;
 function show(v,stay){clearTimeout(idle);P.classList.toggle('on',v);if(v&&!stay)idle=setTimeout(()=>{if(playing()&&!scr&&!panel)P.classList.remove('on')},3000)}
 function busy(){P.classList.toggle('busy',loading||(want&&audio&&!audio.paused&&audio.readyState<3))}
-function state(){const p=playing(),n=ended?'re':p?'pause':'play';ico($('play'),n);ico($('mp'),n);$('play').setAttribute('aria-label',p?'Pause':'Play');busy();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
+// the phone's screen stays on while a video plays: the browser's wake lock, or, where an app refuses that, a tiny silent
+// video under the picture. It has to be unmuted and not looped, or iPhones ignore it, and iPhones stop our sound when it
+// starts, so it is unlocked by the first tap and starts before the sound.
+let lock=null,canLock=null,held=false,swap=false;const wv=document.createElement('video');wv.src='ca/awake.mp4';wv.playsInline=true;wv.preload='auto';wv.tabIndex=-1;wv.setAttribute('aria-hidden','true');wv.disableRemotePlayback=true;wv.id='awake';$('stage').prepend(wv);wv.ontimeupdate=()=>{if(wv.currentTime>2.5)wv.currentTime=0};
+const askLock=()=>navigator.wakeLock?navigator.wakeLock.request('screen').then(l=>{canLock=true;return l}):Promise.reject();
+function awake(on){if(on===held||swap&&!on)return;held=on;if(!on){lock?.release().catch(()=>{});lock=null;wv.pause();return}
+  if(canLock===false)return void wv.play().catch(()=>{});
+  askLock().then(l=>{if(!held)return l.release();lock=l}).catch(()=>{if(document.hidden){held=false;return}canLock=false;if(held){const p=!audio.paused;swap=p;wv.play().catch(()=>{}).then(()=>setTimeout(()=>{swap=false;if(p&&audio.paused&&!ended)audio.play().catch(()=>state());else state()},250))}})}
+function primeAwake(e){if(!e.isTrusted)return;removeEventListener('click',primeAwake,true);removeEventListener('keydown',primeAwake,true);if(audio&&!audio.paused)return;wv.play().then(()=>{if(!held||canLock)wv.pause()}).catch(()=>{});askLock().then(l=>held?0:l.release()).catch(()=>{canLock=false})}
+addEventListener('click',primeAwake,true);addEventListener('keydown',primeAwake,true);
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(canLock!==false){held=false;lock=null}}else if(audio&&playing())awake(true)});
+function state(){awake(!!audio&&playing());const p=playing(),n=ended?'re':p?'pause':'play';ico($('play'),n);ico($('mp'),n);$('play').setAttribute('aria-label',p?'Pause':'Play');busy();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
 function setEnded(v){ended=v;P.classList.toggle('ended',v);if(v){const n=near(1);$('end').querySelector('small').textContent=n<0?'':'Up next';$('end').querySelector('b').textContent=n<0?'Playlist finished':name(n);$('ennext').style.display=n<0?'none':''}if(audio)state()}
 // the picture: a 3D book for the audiobooks, still screens for current affairs
 let bookR=null,front=0,shownSlide=null;
-function stageUp(){const s=!!D.slides;P.classList.toggle('slides',s);if(s){render=slideR;shownSlide=null;for(const i of['card','doha','fade'])$(i).style.opacity=0}else if(bookR){render=bookR;setPart.scene()}else{scene();bookR=render}ready=true;$('load')?.remove()}
+// a film episode draws its scenes live over the chapter stills, which stay as loading picture and fallback
+let film=null;
+function filmUp(){const src=D.film;if(film?.src===src&&src)return;if(film){film.dead=true;film.api?.destroy();film.box.remove();film.ro?.disconnect();film=null}if(!src)return;
+  const f=film={src,box:el('div','film'),api:null};$('slides').append(f.box);
+  import(new URL(src,document.baseURI).href).then(m=>f.dead?null:m.mount(f.box,{base:src.slice(0,src.lastIndexOf('/')+1)})).then(async a=>{if(!a)return;if(f.dead)return a.destroy();const fit=()=>{const w=f.box.clientWidth,h=f.box.clientHeight;if(!w||!h)return;a.resize(w,h);if(f.api)a.render(now())};fit();await a.ready?.(audio?audio.currentTime:0);if(f.dead)return a.destroy();f.api=a;a.render(now());f.ro=new ResizeObserver(fit);f.ro.observe(f.box);f.box.classList.add('on')}).catch(e=>{console.warn('film',e);if(!f.dead)f.box.remove()})}
+function stageUp(){const s=!!D.slides;P.classList.toggle('slides',s);filmUp();if(s){render=slideR;shownSlide=null;for(const i of['card','doha','fade'])$(i).style.opacity=0}else if(bookR){render=bookR;setPart.scene()}else{scene();bookR=render}ready=true;$('load')?.remove()}
 const slideAt=(p,t)=>{let n=0;while(n+1<p.slides.length&&t>=p.slides[n+1][0])n++;return n};
 function slideR(t){const n=slideAt(D,t),f=D.slides[n][1];if(f!==shownSlide){const im=$('slides').children,a=im[front],b=im[front=1-front];b.onload=()=>glow(b);b.src=f;b.className='go';a.className='';shownSlide=f;for(const x of D.slides.slice(n+1,n+3))new Image().src=x[1]}
+  if(film?.api)try{const f=film;f.api.render(t);if(audio?.paused&&f.at!==t){f.at=t;f.api.ready?.(t).then(()=>f.at===t&&film===f&&f.api?.render(t))}}catch(e){console.warn('film',e);film.api=null;film.box.remove()}
   let q=null;for(const[i,x]of D.phrases.entries()){const nx=D.phrases[i+1];if(t>=x.a-.12&&t<Math.min(x.b+.7,nx?nx.a-.12:1e9))q=x}
   const c=q?q.a+'|'+capText(q,t):'',s=$('sub');if(s.c!==c){s.c=c;s.className='';s.style.visibility=q?'visible':'hidden';s.innerHTML=q?(q.who?`<b class="w${q.who==='Teacher'?'':' o'}">${esc(q.who)}</b> `:'')+esc(capText(q,t)).replace(/\*([^*]+)\*/g,'<b>$1</b>').replace(/\*/g,''):''}
   $('fade').style.opacity=ss((t-D.total+1.2)/1.2);sync(t,q)}
