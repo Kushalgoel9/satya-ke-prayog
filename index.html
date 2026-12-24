@@ -286,7 +286,7 @@ async function need(k,t=0){const p=prep(k);if(p.slides){const im=new Image;im.sr
 // a phone cannot hold the whole book: keep this video and its neighbours only
 function free(k){const n=near(1),b=near(-1),keep=new Set([...BASE,...pagesOf(k),...pagesOf(n)]);for(const i in T)if(!keep.has(+i)){T[i].dispose();URL.revokeObjectURL(T[i].u);delete T[i]}for(const i in url)if(![k,n,b].includes(+i)){URL.revokeObjectURL(url[i]);delete url[i]}}
 async function boot(){
-  const[B,E]=await Promise.all([fetch('book.json').then(r=>r.json()),fetch('episodes.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);BOOK=B;
+  const[B,E]=await Promise.all([fetch('book.json').then(r=>r.json()),fetch('episodes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])]);BOOK=B;
   for(const e of E){if(e.soon)SOON.push(e);else{for(const q of e.phrases)q.boxes=[];BOOK.parts[e.k]={music:[],flips:[],changes:[],track:[],tidy:true,...e}}}
   audio=new Audio;audio.preload='auto';ui();P.classList.remove('busy');
   const c=WEB&&new URLSearchParams(location.search).get('c');ui.start>=0?open(ui.start,false):go(CHAN[c]?c:'home');
